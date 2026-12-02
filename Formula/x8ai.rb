@@ -2,9 +2,9 @@
 class X8ai < Formula
   desc "Terminal-first workspace for coding with AI agents"
   homepage "https://github.com/aashirvad08/x8ai-workspace"
-  url "https://github.com/aashirvad08/x8ai-workspace/releases/download/v0.7.0/x8ai-0.7.0-macos.tar.gz"
-  version "0.7.0"
-  sha256 "415dffb5ea21536897fd160fc304a898c0704f7097140e2f5ad110f025efe60b"
+  url "https://github.com/aashirvad08/x8ai-workspace/releases/download/v0.7.1/x8ai-0.7.1-macos.tar.gz"
+  version "0.7.1"
+  sha256 "44d3c7499b95dc0399475ebff95c677424e73c188297cf7bd5c423899f88feab"
 
   depends_on :macos
 
