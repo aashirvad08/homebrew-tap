@@ -1,10 +1,12 @@
-# Homebrew tap for x8ai
+# Homebrew tap for alike
 
 ```sh
-brew install aashirvad08/tap/x8ai
-x8ai
+brew install aashirvad08/tap/alike
+alike
 ```
 
-`x8ai` is [x8ai Workspace](https://github.com/aashirvad08/x8ai-workspace) in your
-terminal. The formula is generated for each release by the workspace's release
-workflow (`scripts/release/homebrew-formula.sh`).
+`alike` is [alike](https://github.com/aashirvad08/alike), a workspace for coding
+with AI agents, in your terminal. It was called x8ai up to 0.7.1, and
+`brew update` replaces an installed x8ai with alike. The formula is generated
+for each release by alike's release workflow
+(`scripts/release/homebrew-formula.sh`).
