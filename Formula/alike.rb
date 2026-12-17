@@ -2,9 +2,9 @@
 class Alike < Formula
   desc "Terminal-first workspace for coding with AI agents"
   homepage "https://github.com/aashirvad08/alike"
-  url "https://github.com/aashirvad08/alike/releases/download/v0.8.0/alike-0.8.0-macos.tar.gz"
-  version "0.8.0"
-  sha256 "dea983920cb0dc370f48f6ceba4c3d1baba9cd7517beef2ca17bb7f5ef5d34f9"
+  url "https://github.com/aashirvad08/alike/releases/download/v0.9.0/alike-0.9.0-macos.tar.gz"
+  version "0.9.0"
+  sha256 "1cb354be5ee95b79e8934845dfcd3e9d3e592166602e291201bbfffa8c156eb2"
 
   depends_on :macos
 
